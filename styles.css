@@ -5,8 +5,8 @@
 }
 
 :root {
-    --primary-color: #10b981;
-    --secondary-color: #059669;
+    --primary-color: #8b5cf6;
+    --secondary-color: #7c3aed;
     --text-color: #1f2937;
     --light-bg: #f9fafb;
     --white: #ffffff;
@@ -16,8 +16,8 @@
 
 /* Dark Theme */
 body.dark-theme {
-    --primary-color: #34d399;
-    --secondary-color: #10b981;
+    --primary-color: #a78bfa;
+    --secondary-color: #8b5cf6;
     --text-color: #e5e7eb;
     --light-bg: #1f2937;
     --white: #111827;
